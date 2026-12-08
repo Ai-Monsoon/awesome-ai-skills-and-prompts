@@ -41,6 +41,7 @@ Skills for Claude (Anthropic) in claude.ai, Claude Code and the API, and the doc
 - [trailofbits/skills](https://github.com/trailofbits/skills) - Trail of Bits skills for security research, vulnerability detection and audit workflows. CC-BY-SA-4.0.
 - [trailofbits/skills-curated](https://github.com/trailofbits/skills-curated) - Community skills that Trail of Bits says its staff reviewed before listing. Last updated July 2026.
 - [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) - Anthropic's skill for testing local web apps with Playwright.
+- [imba-agent](https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent) - MIT-licensed skill & hosted MCP servers (keyless docs + Ed25519 prepaid spend) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, 20,000+ gift cards, and KYT screening with zero crypto-withdrawal endpoints.
 
 ### Lists of Claude skills
 
